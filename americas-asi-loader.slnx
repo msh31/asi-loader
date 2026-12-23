@@ -4,4 +4,5 @@
     <Platform Name="x86" />
   </Configurations>
   <Project Path="americas-asi-loader.vcxproj" />
+  <Project Path="test_plugin/test_plugin.vcxproj" />
 </Solution>
