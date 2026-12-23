@@ -14,12 +14,15 @@ DWORD WINAPI load_plugins(LPVOID lpParam) {
     wchar_t buffer[MAX_PATH];
     GetModuleFileNameW(handle, buffer, MAX_PATH);
 
+    fs::path root = buffer;
+    auto plugin_folder = root.parent_path() / "plugins";
+
+    // ugly
+    if (_wcsicmp(root.filename().c_str(), L"PlayRDR2.exe") == 0) return 0;
+
 #ifndef NDEBUG
     MessageBoxW(nullptr, buffer, L"loaded into", MB_OK | MB_TOPMOST);
 #endif
-
-    fs::path root = buffer;
-    auto plugin_folder = root.parent_path() / "plugins";
 
     //TODO: write to a log file in temp dir
 
