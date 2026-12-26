@@ -24,6 +24,7 @@
     <ProjectGuid>{913872eb-49b8-4ac2-afda-2d659f1cfaa7}</ProjectGuid>
     <RootNamespace>americasasiloader</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>asi-loader</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">

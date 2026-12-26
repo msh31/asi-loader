@@ -3,6 +3,6 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="americas-asi-loader.vcxproj" Id="913872eb-49b8-4ac2-afda-2d659f1cfaa7" />
+  <Project Path="asi-loader.vcxproj" Id="913872eb-49b8-4ac2-afda-2d659f1cfaa7" />
   <Project Path="test_plugin/test_plugin.vcxproj" Id="ee4068ce-fa7e-4caa-a764-a77c75ea710f" />
 </Solution>
